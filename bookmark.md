@@ -6,6 +6,8 @@ git 관련 북마크
 
 [왜 git을 사용해야 하는가?](http://pismute.github.io/whygitisbetter/)
 
+[git branch 전략](http://ohgyun.com/402)
+
 ## react
 react 관련 북마크
 
