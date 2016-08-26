@@ -15,6 +15,8 @@
 
 http://scanlibs.com/react-js-essentials/
 
+[react 시작하기](http://blog.gaerae.com/2016/04/hello-react.html)
+
 ## ES6
 ES6 관련 북마크
 
