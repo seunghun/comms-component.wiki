@@ -11,11 +11,11 @@
 * [git 의 주요 명령어 ](http://noritersand.tistory.com/86)
 
 ## react
-[react 알아가기](http://spoqa.github.io/2015/09/09/react-guide-01.html)
+* [react 알아가기](http://spoqa.github.io/2015/09/09/react-guide-01.html)
 
-[react ko doc](https://facebook.github.io/react/docs/getting-started-ko-KR.html) 
+* [react ko doc](https://facebook.github.io/react/docs/getting-started-ko-KR.html) 
 
-[react 시작하기](http://blog.gaerae.com/2016/04/hello-react.html)
+* [react 시작하기](http://blog.gaerae.com/2016/04/hello-react.html)
 
 
 
