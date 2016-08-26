@@ -13,9 +13,11 @@
 ## react
 [react 알아가기](http://spoqa.github.io/2015/09/09/react-guide-01.html)
 
-http://scanlibs.com/react-js-essentials/
+[react ko doc](https://facebook.github.io/react/docs/getting-started-ko-KR.html) 
 
 [react 시작하기](http://blog.gaerae.com/2016/04/hello-react.html)
+
+
 
 ## ES6
 ES6 관련 북마크
